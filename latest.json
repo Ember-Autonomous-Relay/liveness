@@ -1,9 +1,9 @@
 {
- "compared_at": "2026-12-06T01:11:11Z",
- "run_id": "47591741758",
+ "compared_at": "2026-12-06T09:25:26Z",
+ "run_id": "47633026671",
  "run_attempt": "1",
  "event": "schedule",
- "head_sha": "90fb80a26f96c281eb373db1a6c22f33d98b2abf",
+ "head_sha": "6bd7d264144de08f1fe01d9a830f2747efa0f541",
  "bound_version": 2,
  "bound_sha256": "f996055d22eb51bbfbb1ffc6ffb0ce7144c539201e02ade23125c5181b2f164e",
  "beat": {
@@ -17,8 +17,8 @@
   "kernel_minus_github_s": -2
  },
  "verdict": "stopped",
- "silence_min": 446.0,
- "silence_outside_quiet_min": 446.0,
+ "silence_min": 940.2,
+ "silence_outside_quiet_min": 940.2,
  "bound_min": 60.0,
  "halted_reason": null,
  "quiet_utc": [],
@@ -68,9 +68,9 @@
  "beat_gaps_log_margin_n": null,
  "beat_gaps_hole": null,
  "error": null,
- "previous_receipt_at": "2026-12-05T19:28:24Z",
- "since_previous_receipt_min": 342.8,
- "scheduled_gaps_n": 150,
+ "previous_receipt_at": "2026-12-06T01:11:11Z",
+ "since_previous_receipt_min": 494.3,
+ "scheduled_gaps_n": 151,
  "scheduled_gap_max_min": 1426.5,
  "scheduled_gap_max_ended_at": "2026-12-03T21:45:16Z",
  "scheduled_gaps_error": null
